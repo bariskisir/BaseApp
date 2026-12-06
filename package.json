@@ -43,7 +43,7 @@
     "@biomejs/biome": "2.6.9",
     "@types/node": "26.6.6",
     "@vitest/coverage-v8": "5.1.2",
-    "electron": "45.4.1",
+    "electron": "45.6.0",
     "electron-builder": "26.18.0",
     "i18next": "27.2.9",
     "prettier": "3.10.1",
